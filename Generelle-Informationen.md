@@ -1,3 +1,6 @@
+# Aktueller Status
+Das Projekt bzw. Netzwerk befindet sich aktuell noch im **Entwicklungsstadium**. Es kann nicht für die Stabilität garantiert werden, das Finden von Fehlern ist wahrscheinlich. Diese, sofern möglich, bitte über den ["Issues"-Tab](https://github.com/just-dev-creator/homburg-server/issues) melden! 
+
 # Generelle Informationen zur Verbindung auf den Server
 
 |   |   |
