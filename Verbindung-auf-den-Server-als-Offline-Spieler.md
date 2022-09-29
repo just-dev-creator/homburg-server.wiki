@@ -11,4 +11,8 @@ Leider treten beim Verwenden von Offline-Konten viele Probleme auf. Folgende Sch
 1. Überprüfen, ob der Benutzername schon verwendet wird.
 2. Überprüfen, ob das Problem auch beim Verbinden mit anderen Nutzernamen auftritt.
 3. Überprüfen, ob das Problem auch beim Verwenden anderer Launcher auftritt.
-4. Notieren des genauen Problems und des Problemhergangs, damit der Fehler reproduziert werden kann.
+4. Überprüfen, ob es sich um ein bekanntes Problem handelt. 
+5. Notieren des genauen Problems und des Problemhergangs, damit der Fehler reproduziert werden kann.
+
+## Bekannte Probleme
+1. Bei jedem Verbinden, d.h. auch beim Verbinden von einem Unter-Server auf die Lobby, müssen Offline-Spieler erneut ihr Passwort eingeben. Zum aktuellen Zeitpunkt leider nicht lösbar. 
