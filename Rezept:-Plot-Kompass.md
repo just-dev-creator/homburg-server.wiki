@@ -2,6 +2,7 @@
 3x3 Crafting Table
 
 ![Recipe](https://user-images.githubusercontent.com/67005012/195343544-cd09aed0-2ba3-42a4-a99c-a6150c002e55.png)
+
 **Benötigte Materialien:**
 - 4x Redstone
 - 2x Gold Ingot
